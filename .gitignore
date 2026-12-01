@@ -1,0 +1,10 @@
+# Build output
+build/
+out/
+
+# Visual Studio / editors
+.vs/
+.vscode/
+*.user
+*.suo
+CMakeUserPresets.json
